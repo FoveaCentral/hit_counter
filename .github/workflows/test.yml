@@ -11,7 +11,7 @@ jobs:
     name: Ruby ${{ matrix.ruby-version }}
     strategy:
       matrix:
-        ruby-version: [3.4.12, 4.0.9]
+        ruby-version: [3.3.14, 3.4.13, 4.0.10]
     steps:
     - uses: step-security/harden-runner@aebdcf6156ab6691adf63218240e476564a1ed4c # v2.23.0
       with:
