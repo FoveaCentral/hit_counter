@@ -25,7 +25,7 @@ jobs:
     - run: |
         sudo apt-get update
         sudo apt-get install -y libmagickwand-dev
-    - uses: ruby/setup-ruby@be3c7df29b3349ec6bcfc6b4792f1cf9f5237d18
+    - uses: ruby/setup-ruby@13841a643d859a0b8166ebb0211afbf488121be4
       with:
         ruby-version: ${{ matrix.ruby-version }}
         bundler-cache: true # 'bundle install' and cache
